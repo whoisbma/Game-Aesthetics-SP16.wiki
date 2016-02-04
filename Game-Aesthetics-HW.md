@@ -1,5 +1,5 @@
 ### Class 01 - Intro
-Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square </a>
+Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </a>
  <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Sword </a>
 
 
