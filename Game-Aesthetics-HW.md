@@ -5,8 +5,7 @@ Have a folder for each week of class.
 Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </a>
  <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Sword </a>
 
-
-### Class 02 -
+### Class 02 - Text Adventures
 
 ### Class 03 - 
 
