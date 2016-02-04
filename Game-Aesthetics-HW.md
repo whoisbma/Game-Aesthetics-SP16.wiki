@@ -1,3 +1,6 @@
+Please post links to your Github repos for each homework!
+Have a folder for each week of class.
+
 ### Class 01 - Intro
 Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </a>
  <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Sword </a>
