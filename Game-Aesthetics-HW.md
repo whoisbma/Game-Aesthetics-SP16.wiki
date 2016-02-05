@@ -5,6 +5,8 @@ Have a folder for each week of class.
 Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </a>
  <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Sword </a>
 
+Andrew Genualdi <a href ="https://github.com/loldi/GameAesthetics/blob/master/QUOTEendlessRunnerEndQUOTE.cpp"> Spaceship Shooter </a>
+
 #### Class 02 - Text Adventures
 
 #### Class 03 - 
