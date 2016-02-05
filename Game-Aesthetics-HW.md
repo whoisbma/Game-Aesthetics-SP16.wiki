@@ -9,6 +9,8 @@ Andrew Genualdi <a href ="https://github.com/loldi/GameAesthetics/blob/master/QU
 
 Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class1/Week1HW.cpp">Broken Snake</a>
 
+Courtney Snavely <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week1"> </a>
+
 #### Class 02 - Text Adventures
 
 #### Class 03 - 
