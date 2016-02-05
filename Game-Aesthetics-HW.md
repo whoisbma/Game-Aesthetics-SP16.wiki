@@ -7,6 +7,8 @@ Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </
 
 Andrew Genualdi <a href ="https://github.com/loldi/GameAesthetics/blob/master/QUOTEendlessRunnerEndQUOTE.cpp"> Spaceship Shooter </a>
 
+Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class1/Week1HW.cpp">Broken Snake</a>
+
 #### Class 02 - Text Adventures
 
 #### Class 03 - 
