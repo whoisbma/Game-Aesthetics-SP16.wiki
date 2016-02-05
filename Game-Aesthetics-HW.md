@@ -11,6 +11,8 @@ Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/ma
 
 Courtney Snavely <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week1">HW week1</a>
 
+Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/blob/master/Homework/Week1/board.cpp">Difficult Basketball Game</a>
+
 #### Class 02 - Text Adventures
 
 #### Class 03 - 
