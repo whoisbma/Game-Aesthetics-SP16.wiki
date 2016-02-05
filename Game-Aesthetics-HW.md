@@ -13,6 +13,8 @@ Courtney Snavely <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/ma
 
 Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/blob/master/Homework/Week1/board.cpp">Difficult Basketball Game</a>
 
+Merrilee Pan <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/cost.cpp">Calculating Price per Pound</a> <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/triangle.cpp">Right Angle Triangles</a>
+
 #### Class 02 - Text Adventures
 
 #### Class 03 - 
