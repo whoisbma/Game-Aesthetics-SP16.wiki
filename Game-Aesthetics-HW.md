@@ -23,7 +23,7 @@ CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> H
 
 Ben <a href="https://github.com/benmirath/GameAesthetics">Homework</a>
 
-Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class02/homework">Class 2 Homework</a>
+Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class02/homework">Class 02 Homework</a>
 
 #### Class 03 - 
 
