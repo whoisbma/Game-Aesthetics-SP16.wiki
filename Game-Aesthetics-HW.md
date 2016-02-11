@@ -17,6 +17,8 @@ Merrilee Pan <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master
 
 Yue Lin <a href= "https://github.com/chrislin1202/gameAesthetics/blob/master/week1/shape.cpp">Draw Simple Shape</a>
 
+Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class01">Class 01 Homework</a>
+
 #### Class 02 - Text Adventures
 
 CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
