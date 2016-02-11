@@ -15,6 +15,8 @@ Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/blob/master/Home
 
 Merrilee Pan <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/cost.cpp">Calculating Price per Pound</a> <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/triangle.cpp">Right Angle Triangles</a>
 
+Yue Lin <a href= "https://github.com/chrislin1202/gameAesthetics/blob/master/week1/shape.cpp">Draw Simple Shape</a>
+
 #### Class 02 - Text Adventures
 
 #### Class 03 - 
