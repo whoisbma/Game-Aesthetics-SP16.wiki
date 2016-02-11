@@ -19,6 +19,8 @@ Yue Lin <a href= "https://github.com/chrislin1202/gameAesthetics/blob/master/wee
 
 #### Class 02 - Text Adventures
 
+CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
+
 #### Class 03 - 
 
 #### Class 04 - 
