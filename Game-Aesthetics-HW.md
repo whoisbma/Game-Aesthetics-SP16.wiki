@@ -21,6 +21,8 @@ Yue Lin <a href= "https://github.com/chrislin1202/gameAesthetics/blob/master/wee
 
 CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
 
+Ben <a href="https://github.com/benmirath/GameAesthetics">Homework</a>
+
 #### Class 03 - 
 
 #### Class 04 - 
