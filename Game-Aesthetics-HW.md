@@ -19,6 +19,7 @@ Yue Lin <a href= "https://github.com/chrislin1202/gameAesthetics/blob/master/wee
 
 Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class01">Class 01 Homework</a>
 
+Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-01">class-01 homework </a>
 #### Class 02 - Text Adventures
 
 CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
@@ -26,6 +27,8 @@ CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> H
 Ben <a href="https://github.com/benmirath/GameAesthetics">Homework</a>
 
 Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class02/homework">Class 02 Homework</a>
+
+Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-02"> class -2 homework</a>
 
 #### Class 03 - 
 
