@@ -24,7 +24,7 @@ Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master
 
 CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
 
-Ben <a href="https://github.com/benmirath/GameAesthetics">Homework</a>
+Ben Miller<a href="https://github.com/benmirath/GameAesthetics/tree/master/Week2">Homework</a>
 
 Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class02/homework">Class 02 Homework</a>
 
