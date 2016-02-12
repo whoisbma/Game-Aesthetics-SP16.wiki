@@ -38,6 +38,8 @@ Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/ma
 
 Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week2"> week2 Homework</a>
 
+Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/parser.cpp"> week 2 homework </a>
+
 #### Class 03 - 
 
 #### Class 04 - 
