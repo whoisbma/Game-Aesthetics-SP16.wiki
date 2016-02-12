@@ -33,6 +33,9 @@ Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master
 Merrilee Pan <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%202"> Week 2 Homework</a>
 
 Courtney <a href="https://github.com/snavc270/game-aesthetic-hw/tree/master/week2"> Week 2 Homework </a>
+
+Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class2/HW4.cpp">Week 2 Homework</a>
+
 #### Class 03 - 
 
 #### Class 04 - 
