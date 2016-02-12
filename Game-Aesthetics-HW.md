@@ -36,6 +36,8 @@ Courtney <a href="https://github.com/snavc270/game-aesthetic-hw/tree/master/week
 
 Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class2/HW4.cpp">Week 2 Homework</a>
 
+Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week2"> week2 Homework</a>
+
 #### Class 03 - 
 
 #### Class 04 - 
