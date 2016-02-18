@@ -42,7 +42,7 @@ Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/p
 
 #### Class 03 - File IO, Grid Mechanics
 
-#### Class 04 - 
+#### Class 04 - Text-based User Interfaces, Proc Gen 1
 
 #### Class 05 - 
 
