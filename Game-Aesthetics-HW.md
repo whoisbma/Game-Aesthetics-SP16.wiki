@@ -42,6 +42,8 @@ Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/p
 
 #### Class 03 - File IO, Grid Mechanics
 
+Longze Xia <a href = "https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-03-fileIO"> Week 3 Homework </a>
+
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 
 #### Class 05 - 
