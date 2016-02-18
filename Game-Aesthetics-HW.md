@@ -44,6 +44,8 @@ Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/p
 
 Longze Xia <a href = "https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-03-fileIO"> Week 3 Homework </a>
 
+Courtney <a href = "https://github.com/snavc270/game-aesthetic-hw/tree/master/week3"> week3 homework </a>
+
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 
 #### Class 05 - 
