@@ -50,6 +50,8 @@ Ben <a href="https://github.com/benmirath/GameAesthetics/blob/master/Week3/match
 
 Yue <a href="https://github.com/chrislin1202/gameAesthetics/tree/master/week3"> week3 homework </a>
 
+Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class3/HW.cpp">Week 3 Homework (Still in progress)</a>
+
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 
 #### Class 05 - 
