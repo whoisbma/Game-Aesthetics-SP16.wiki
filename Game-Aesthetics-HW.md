@@ -47,6 +47,7 @@ Longze Xia <a href = "https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/mas
 Courtney <a href = "https://github.com/snavc270/game-aesthetic-hw/tree/master/week3"> week3 homework </a>
 
 Ben <a href="https://github.com/benmirath/GameAesthetics/blob/master/Week3/match3.cpp"> homework (still updating)</a>
+
 Yue <a href="https://github.com/chrislin1202/gameAesthetics/tree/master/week3"> week3 homework </a>
 
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
