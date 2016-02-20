@@ -48,7 +48,7 @@ Courtney <a href = "https://github.com/snavc270/game-aesthetic-hw/tree/master/we
 
 Ben <a href="https://github.com/benmirath/GameAesthetics/blob/master/Week3/match3.cpp"> homework (still updating)</a>
 
-Yue <a href="https://github.com/chrislin1202/gameAesthetics/tree/master/week3"> week3 homework </a>
+Yue <a href="https://github.com/chrislin1202/gameAesthetics/tree/master/week3"> week3 homework(in progress)</a>
 
 Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class3/HW.cpp">Week 3 Homework (Still in progress)</a>
 
