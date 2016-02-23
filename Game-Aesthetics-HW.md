@@ -54,6 +54,8 @@ Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/ma
 
 Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%203"> Week 3 Homework</a>
 
+Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-03"> class-03 homework </a>
+
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 
 #### Class 05 - 
