@@ -22,6 +22,8 @@ Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/maste
 Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-01">class-01 homework </a>
 #### Class 02 - Text Adventures
 
+Ralph Moreau <a href="http://reidodesign.co/up/GA/hw2/HW%20bundle1.zip">Homework Excercises</a>
+
 CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
 
 Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week2">Homework</a>
