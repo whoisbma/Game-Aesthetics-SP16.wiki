@@ -43,6 +43,7 @@ Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/we
 Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/parser.cpp"> week 2 homework </a>
 
 #### Class 03 - File IO, Grid Mechanics
+Ralph Moreau <a href="http://reidodesign.co/up/GA/hw3/HW%20bundle2.zip">Homework Excercises</a>
 
 Longze Xia <a href = "https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-03-fileIO"> Week 3 Homework </a>
 
