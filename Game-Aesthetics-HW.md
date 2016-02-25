@@ -69,6 +69,8 @@ Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week
 Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week4/sketch_2_18_Homework" > Week 4 homework (still in progress) </a>
 
 Andrew <a href="https://github.com/loldi/GameAesthetics/blob/master/homework4/homework4.pde" > Week 4 Adventure Game </a>
+
+Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class04/hw4">Class 04 Homework</a>
 #### Class 05 - 
 
 #### Class 06 - 
