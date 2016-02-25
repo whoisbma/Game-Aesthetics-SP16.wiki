@@ -74,6 +74,8 @@ Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/maste
 
 Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/tree/master/WEEK4/sketch_160225d">WEEK4(in progress)</a>
 
+Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week4/textMaze"> Class 04 HW</a>
+
 #### Class 05 - 
 
 #### Class 06 - 
