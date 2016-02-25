@@ -59,7 +59,7 @@ Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week
 
 Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-03"> class-03 homework </a>
 
-Yan <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 HW </a>
+Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 HW </a>
 
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
@@ -71,6 +71,9 @@ Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/wee
 Andrew <a href="https://github.com/loldi/GameAesthetics/blob/master/homework4/homework4.pde" > Week 4 Adventure Game </a>
 
 Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class04/hw4">Class 04 Homework</a>
+
+Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/tree/master/WEEK4/sketch_160225d">WEEK4(in progress)</a>
+
 #### Class 05 - 
 
 #### Class 06 - 
