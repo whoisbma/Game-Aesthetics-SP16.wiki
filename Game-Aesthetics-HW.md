@@ -76,6 +76,8 @@ Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/tree/master/WEE
 
 Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week4/textMaze"> Class 04 HW</a>
 
+Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/tree/master/Class4/Week4HW">Week 4 Homework</a>
+
 #### Class 05 - 
 
 #### Class 06 - 
