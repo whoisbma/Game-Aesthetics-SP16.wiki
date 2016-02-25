@@ -59,7 +59,7 @@ Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week
 
 Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-03"> class-03 homework </a>
 
-Yan <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 </a>
+Yan <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 HW </a>
 
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
