@@ -61,6 +61,8 @@ Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/cla
 
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
+
+Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%204/tui"> Week 4 Homework (work in progress)</a>
 #### Class 05 - 
 
 #### Class 06 - 
