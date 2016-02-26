@@ -64,7 +64,7 @@ Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEE
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
 Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
 
-Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%204/tui"> Week 4 Homework (work in progress)</a>
+Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%204/tui"> Week 4 Homework</a>
 
 Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week4/sketch_2_18_Homework" > Week 4 homework (still in progress) </a>
 
