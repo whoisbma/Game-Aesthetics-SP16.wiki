@@ -2,24 +2,18 @@ Please post links to your Github repos for each homework!
 Have a folder for each week of class.
 
 #### Class 01 - Intro
-Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </a>
+
+* Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </a>
  <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Sword </a>
+* Andrew Genualdi <a href ="https://github.com/loldi/GameAesthetics/blob/master/QUOTEendlessRunnerEndQUOTE.cpp"> Spaceship Shooter </a>
+* Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class1/Week1HW.cpp">Broken Snake</a>
+* Courtney Snavely <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week1">HW week1</a>
+* Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/blob/master/Homework/Week1/board.cpp">Difficult Basketball Game</a>
+* Merrilee Pan <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/cost.cpp">Calculating Price per Pound</a> <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/triangle.cpp">Right Angle Triangles</a>
+* Yue Lin <a href= "https://github.com/chrislin1202/gameAesthetics/blob/master/week1/shape.cpp">Draw Simple Shape</a>
+* Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class01">Class 01 Homework</a>
+* Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-01">class-01 homework </a>
 
-Andrew Genualdi <a href ="https://github.com/loldi/GameAesthetics/blob/master/QUOTEendlessRunnerEndQUOTE.cpp"> Spaceship Shooter </a>
-
-Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class1/Week1HW.cpp">Broken Snake</a>
-
-Courtney Snavely <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week1">HW week1</a>
-
-Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/blob/master/Homework/Week1/board.cpp">Difficult Basketball Game</a>
-
-Merrilee Pan <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/cost.cpp">Calculating Price per Pound</a> <a href= "https://github.com/panm111/GameAesthetics_S16/blob/master/Week%201/triangle.cpp">Right Angle Triangles</a>
-
-Yue Lin <a href= "https://github.com/chrislin1202/gameAesthetics/blob/master/week1/shape.cpp">Draw Simple Shape</a>
-
-Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class01">Class 01 Homework</a>
-
-Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-01">class-01 homework </a>
 #### Class 02 - Text Adventures
 
 Ralph Moreau <a href="http://reidodesign.co/up/GA/hw2/HW%20bundle1.zip">Homework Excercises</a>
