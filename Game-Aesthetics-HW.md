@@ -39,7 +39,7 @@ Have a folder for each week of class.
 * Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-03"> class-03 homework </a>
 * Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 HW </a>
 
-#### Class 04 - Text-based User Interfaces, Proc Gen 1
+#### Class 04 - Text-based User Interfaces
 
 * Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
 * Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%204/tui"> Week 4 Homework</a>
@@ -52,7 +52,7 @@ Have a folder for each week of class.
 * Longze Xia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-04-">Week 4 Homework (in progress)</a>
 * Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week4"> week 4 homework </a>
 
-#### Class 05 - Proc Gen 2
+#### Class 05 - Proc Gen
 
 *
 *
