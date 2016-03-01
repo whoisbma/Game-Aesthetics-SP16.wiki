@@ -82,7 +82,7 @@ Longze Xia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/maste
 
 Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week4"> week 4 homework </a>
 
-#### Class 05 - 
+#### Class 05 - Proc Gen 2
 
 #### Class 06 - 
 
