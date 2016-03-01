@@ -16,67 +16,48 @@ Have a folder for each week of class.
 
 #### Class 02 - Text Adventures
 
-Ralph Moreau <a href="http://reidodesign.co/up/GA/hw2/HW%20bundle1.zip">Homework Excercises</a>
-
-CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
-
-Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week2">Homework</a>
-
-Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class02/homework">Class 02 Homework</a>
-
-Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-02"> class -2 homework</a>
-
-Merrilee Pan <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%202"> Week 2 Homework</a>
-
-Courtney <a href="https://github.com/snavc270/game-aesthetic-hw/tree/master/week2"> Week 2 Homework </a>
-
-Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class2/HW4.cpp">Week 2 Homework</a>
-
-Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week2"> week2 Homework</a>
-
-Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/parser.cpp"> week 2 homework </a>
+* Ralph Moreau <a href="http://reidodesign.co/up/GA/hw2/HW%20bundle1.zip">Homework Excercises</a>
+* CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
+* Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week2">Homework</a>
+* Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class02/homework">Class 02 Homework</a>
+* Miyeon Kim <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-02"> class -2 homework</a>
+* Merrilee Pan <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%202"> Week 2 Homework</a>
+* Courtney <a href="https://github.com/snavc270/game-aesthetic-hw/tree/master/week2"> Week 2 Homework </a>
+* Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class2/HW4.cpp">Week 2 Homework</a>
+* Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week2"> week2 Homework</a>
+* Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/parser.cpp"> week 2 homework </a>
 
 #### Class 03 - File IO, Grid Mechanics
-Ralph Moreau <a href="http://reidodesign.co/up/GA/hw3/HW%20bundle2.zip">Homework Exercise</a>
 
-Longze Xia <a href = "https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-03-fileIO"> Week 3 Homework </a>
-
-Courtney <a href = "https://github.com/snavc270/game-aesthetic-hw/tree/master/week3"> week3 homework </a>
-
-Ben <a href="https://github.com/benmirath/GameAesthetics/blob/master/Week3/match3.cpp"> homework (still updating)</a>
-
-Yue <a href="https://github.com/chrislin1202/gameAesthetics/tree/master/week3"> week3 homework (in progress)</a>
-
-Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class3/HW.cpp">Week 3 Homework (Still in progress)</a>
-
-Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%203"> Week 3 Homework</a>
-
-Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-03"> class-03 homework </a>
-
-Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 HW </a>
+* Ralph Moreau <a href="http://reidodesign.co/up/GA/hw3/HW%20bundle2.zip">Homework Exercise</a>
+* Longze Xia <a href = "https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-03-fileIO"> Week 3 Homework </a>
+* Courtney <a href = "https://github.com/snavc270/game-aesthetic-hw/tree/master/week3"> week3 homework </a>
+* Ben <a href="https://github.com/benmirath/GameAesthetics/blob/master/Week3/match3.cpp"> homework (still updating)</a>
+* Yue <a href="https://github.com/chrislin1202/gameAesthetics/tree/master/week3"> week3 homework (in progress)</a>
+* Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class3/HW.cpp">Week 3 Homework (Still in progress)</a>
+* Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%203"> Week 3 Homework</a>
+* Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-03"> class-03 homework </a>
+* Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 HW </a>
 
 #### Class 04 - Text-based User Interfaces, Proc Gen 1
-Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
 
-Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%204/tui"> Week 4 Homework</a>
-
-Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week4/sketch_2_18_Homework" > Week 4 homework (still in progress) </a>
-
-Andrew <a href="https://github.com/loldi/GameAesthetics/blob/master/homework4/homework4.pde" > Week 4 Adventure Game </a>
-
-Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class04/hw4">Class 04 Homework</a>
-
-Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/tree/master/WEEK4/sketch_160225d">WEEK4(in progress)</a>
-
-Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week4/textMaze"> Class 04 HW</a>
-
-Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/tree/master/Class4/Week4HW">Week 4 Homework</a>
-
-Longze Xia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-04-">Week 4 Homework (in progress)</a>
-
-Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week4"> week 4 homework </a>
+* Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
+* Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%204/tui"> Week 4 Homework</a>
+* Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week4/sketch_2_18_Homework" > Week 4 homework (still in progress) </a>
+* Andrew <a href="https://github.com/loldi/GameAesthetics/blob/master/homework4/homework4.pde" > Week 4 Adventure Game </a>
+* Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class04/hw4">Class 04 Homework</a>
+* Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/tree/master/WEEK4/sketch_160225d">WEEK4(in progress)</a>
+* Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week4/textMaze"> Class 04 HW</a>
+* Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/tree/master/Class4/Week4HW">Week 4 Homework</a>
+* Longze Xia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-04-">Week 4 Homework (in progress)</a>
+* Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week4"> week 4 homework </a>
 
 #### Class 05 - Proc Gen 2
+
+*
+*
+*
+*
 
 #### Class 06 - 
 
