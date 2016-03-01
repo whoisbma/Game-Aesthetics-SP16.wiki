@@ -51,7 +51,7 @@ Have a folder for each week of class.
 * Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/tree/master/Class4/Week4HW">Week 4 Homework</a>
 * Longze Xia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-04-">Week 4 Homework (in progress)</a>
 * Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week4"> week 4 homework </a>
-
+* Miyeon <a href = "https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-04"> class-04 homework </a>
 #### Class 05 - Proc Gen
 
 *
