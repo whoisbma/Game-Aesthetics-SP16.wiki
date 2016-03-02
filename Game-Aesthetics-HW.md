@@ -16,7 +16,7 @@ Have a folder for each week of class.
 
 #### Class 02 - Text Adventures
 
-* Ralph Moreau <a href="http://reidodesign.co/up/GA/hw2/HW%20bundle1.zip">Homework Excercises</a>
+* Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW%20bundle2">Homework Excercises</a>
 * CHUCK <a href= "https://github.com/duckduckchuck/gAClassFiles/tree/master/02"> HOMEWORK EXERCISES</a>
 * Ben Miller <a href="https://github.com/benmirath/GameAesthetics/tree/master/Week2">Homework</a>
 * Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class02/homework">Class 02 Homework</a>
@@ -41,7 +41,7 @@ Have a folder for each week of class.
 
 #### Class 04 - Text-based User Interfaces
 
-* Ralph Moreau <a href="http://reidodesign.co/up/GA/hw4/Grid_map.zip">Homework Exercise</a>
+* Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW_bundle%203">Homework Exercise</a>
 * Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%204/tui"> Week 4 Homework</a>
 * Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week4/sketch_2_18_Homework" > Week 4 homework (still in progress) </a>
 * Andrew <a href="https://github.com/loldi/GameAesthetics/blob/master/homework4/homework4.pde" > Week 4 Adventure Game </a>
@@ -54,7 +54,7 @@ Have a folder for each week of class.
 * Miyeon <a href = "https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-04"> class-04 homework </a>
 
 #### Class 05 - Proc Gen
-
+* Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW_bundle%204">Homework Exercises</a>
 *
 *
 *
