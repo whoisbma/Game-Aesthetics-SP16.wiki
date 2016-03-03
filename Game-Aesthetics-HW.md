@@ -56,7 +56,7 @@ Have a folder for each week of class.
 #### Class 05 - Proc Gen
 * Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW_bundle%204">Homework Exercises</a>
 * Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%205/Week5Homework"> Homework (work in progress) </a>
-*
+* LongzeXia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-05-/Week%205%20HW/S1_Main"> Week5 HW </a>
 *
 *
 
