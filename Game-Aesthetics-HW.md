@@ -60,7 +60,7 @@ Have a folder for each week of class.
 *
 *
 
-#### Class 06 - 
+#### Class 06 - Spritesheets
 
 #### Class 07 - 
 
