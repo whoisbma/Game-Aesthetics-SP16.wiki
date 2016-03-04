@@ -59,7 +59,6 @@ Have a folder for each week of class.
 * LongzeXia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-05-/Week%205%20HW/S1_Main"> Week 5 HomeWork </a>
 * Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week5"> Week 5 Hw </a>
 * Yue <a href = "https://github.com/YueLin-Christine/gameAesthetics/tree/master/week5/gridPlay_noise2"> week5 Homework </a>
-
 * Ben <a href = "https://github.com/benmirath/GameAesthetics/tree/master/Week5/procGen"> Week 5 hw </a>
 
 #### Class 06 - Spritesheets
