@@ -65,7 +65,7 @@ Have a folder for each week of class.
 * Yue <a href = "https://github.com/YueLin-Christine/gameAesthetics/tree/master/week5/gridPlay_noise2"> week5 Homework </a>
 * Ben <a href = "https://github.com/benmirath/GameAesthetics/tree/master/Week5/procGen"> Week 5 hw </a>
 * Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/tree/master/Homework/Week5/mansionBSP">Mansion Generator</a>
-
+* Mikei <a href = "https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class05/Homework05"> Week 5 hw (fake player) </a>
 
 #### Class 06 - Spritesheets
 
