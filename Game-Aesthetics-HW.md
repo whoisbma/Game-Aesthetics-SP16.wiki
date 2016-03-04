@@ -26,6 +26,8 @@ Have a folder for each week of class.
 * Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class2/HW4.cpp">Week 2 Homework</a>
 * Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week2"> week2 Homework</a>
 * Andrew Genualdi <a href = "https://github.com/loldi/GameAesthetics/blob/master/parser.cpp"> week 2 homework </a>
+* Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/tree/master/Homework/Week2/Homework">Super Parser</a>
+
 
 #### Class 03 - File IO, Grid Mechanics
 
@@ -38,6 +40,7 @@ Have a folder for each week of class.
 * Merrilee <a href="https://github.com/panm111/GameAesthetics_S16/tree/master/Week%203"> Week 3 Homework</a>
 * Miyeon <a href="https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-03"> class-03 homework </a>
 * Yan Hong <a href="https://github.com/hongy935/GameAesthetics_yan/blob/master/WEEK3/05-match_3_game.cpp"> WEEK3 HW </a>
+
 
 #### Class 04 - Text-based User Interfaces
 
@@ -52,6 +55,7 @@ Have a folder for each week of class.
 * Longze Xia <a href="https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-04-">Week 4 Homework (in progress)</a>
 * Yue Lin <a href = "https://github.com/chrislin1202/gameAesthetics/tree/master/week4"> week 4 homework </a>
 * Miyeon <a href = "https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-04"> class-04 homework </a>
+* Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/tree/master/Homework/Week4/roguelike">Monster Quest</a>
 
 #### Class 05 - Proc Gen
 * Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW_bundle%204">Homework Exercises</a>
@@ -60,6 +64,8 @@ Have a folder for each week of class.
 * Courtney <a href= "https://github.com/snavc270/game-aesthetic-hw/tree/master/week5"> Week 5 Hw </a>
 * Yue <a href = "https://github.com/YueLin-Christine/gameAesthetics/tree/master/week5/gridPlay_noise2"> week5 Homework </a>
 * Ben <a href = "https://github.com/benmirath/GameAesthetics/tree/master/Week5/procGen"> Week 5 hw </a>
+* Greg Berg <a href= "https://github.com/GregBergz/GameAesthetics/tree/master/Homework/Week5/mansionBSP">Mansion Generator</a>
+
 
 #### Class 06 - Spritesheets
 
