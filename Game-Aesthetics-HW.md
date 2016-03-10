@@ -70,7 +70,7 @@ Have a folder for each week of class.
 
 
 #### Class 06 - Spritesheets
-
+* Mikei <a href = "https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class06/GameAesClass05Sprites2"> Week 6 hw</a>
 #### Class 07 - 
 
 #### Class 08 - 
