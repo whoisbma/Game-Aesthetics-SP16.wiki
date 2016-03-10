@@ -72,7 +72,7 @@ Have a folder for each week of class.
 #### Class 06 - Spritesheets
 * Mikei <a href = "https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Class06/GameAesClass05Sprites2">Class 6</a>
 * Miyeon <a href = "https://github.com/kimm068/gameaesthetics_miyeon/tree/master/class-06"> class-06 Homework (in progress) </a>
-
+* Ben <a href = "https://github.com/benmirath/GameAesthetics/tree/master/Week6">Class 6 - zeldified from last week</a>
 
 #### Class 07 - 
 
