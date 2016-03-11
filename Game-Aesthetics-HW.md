@@ -3,7 +3,7 @@ Have a folder for each week of class.
 
 #### Class 01 - Intro
 
-* Ralph Moreau <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Square    </a>
+* Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW%20bundle1"> Square    </a>
  <a href="http://reidodesign.co/up/GA/RalphM_hw01.zip"> Sword </a>
 * Andrew Genualdi <a href ="https://github.com/loldi/GameAesthetics/blob/master/QUOTEendlessRunnerEndQUOTE.cpp"> Spaceship Shooter </a>
 * Paul Frank Mallon <a href="https://github.com/PFranklinM/Game-Aesthetics/blob/master/Class1/Week1HW.cpp">Broken Snake</a>
@@ -31,7 +31,7 @@ Have a folder for each week of class.
 
 #### Class 03 - File IO, Grid Mechanics
 
-* Ralph Moreau <a href="http://reidodesign.co/up/GA/hw3/HW%20bundle2.zip">Homework Exercise</a>
+* Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW_bundle%203">Homework Exercise</a>
 * Longze Xia <a href = "https://github.com/LongzeXia/Game-Aesthetics-SP16/tree/master/class-03-fileIO"> Week 3 Homework </a>
 * Courtney <a href = "https://github.com/snavc270/game-aesthetic-hw/tree/master/week3"> week3 homework </a>
 * Ben <a href="https://github.com/benmirath/GameAesthetics/blob/master/Week3/match3.cpp"> homework (still updating)</a>
