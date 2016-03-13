@@ -75,6 +75,7 @@ Have a folder for each week of class.
 * Ben <a href = "https://github.com/benmirath/GameAesthetics/tree/master/Week6">Class 6 - zeldified from last week</a>
 * Yue <a href = "https://github.com/YueLin-Christine/gameAesthetics/tree/master/week6">Week 6 Homework </a>
 * Yan <a href = "https://github.com/hongy935/GameAesthetics_yan/tree/master/WEEK6">Week 6 HW (in progress) </a>
+* Merrilee <a href = "https://github.com/panm111/GameAesthetics_S16/tree/master/Week%206">Week 6 HW </a>
 
 #### Class 07 - 
 
