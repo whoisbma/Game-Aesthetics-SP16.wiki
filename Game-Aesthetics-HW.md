@@ -79,6 +79,8 @@ Have a folder for each week of class.
 
 #### Class 07 - Behavior
 
+Paul Frank Mallon <a href = "https://github.com/PFranklinM/Game-Aesthetics/tree/master/Class7/week7HW">Pacman with one enemy that doesnt work great but still works somewhat</a>
+
 #### Class 08 - 
 
 #### Class 09 - 
