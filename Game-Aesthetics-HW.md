@@ -77,7 +77,7 @@ Have a folder for each week of class.
 * Yan <a href = "https://github.com/hongy935/GameAesthetics_yan/tree/master/WEEK6">Week 6 HW (in progress) </a>
 * Merrilee <a href = "https://github.com/panm111/GameAesthetics_S16/tree/master/Week%206">Week 6 HW </a>
 
-#### Class 07 - 
+#### Class 07 - Behavior
 
 #### Class 08 - 
 
