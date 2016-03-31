@@ -82,6 +82,7 @@ Have a folder for each week of class.
 Paul Frank Mallon <a href = "https://github.com/PFranklinM/Game-Aesthetics/tree/master/Class7/week7HW">Pacman with one enemy that doesnt work great but still works somewhat</a>
 
 #### Class 08 - 
+* Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW_Bundle%207">Homework Exercises</a>
 
 #### Class 09 - 
 
