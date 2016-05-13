@@ -159,6 +159,5 @@ Paul Frank Mallon <a href = "https://github.com/PFranklinM/Game-Aesthetics/tree/
 * Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/HW_Bundle%207">Homework Exercises</a>
 * Yan <a href = "https://github.com/hongy935/GameAesthetics_yan/tree/master/WEEK8">Week 8 HW  </a>
 
-#### Class 09 - 
-
-#### Class 10 - 
+#### FINAL
+* Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Final/TheStruggleIsReal">Final: The Struggle Is Real</a>
