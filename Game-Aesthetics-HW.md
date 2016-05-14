@@ -163,3 +163,5 @@ Paul Frank Mallon <a href = "https://github.com/PFranklinM/Game-Aesthetics/tree/
 * Mikei Huang <a href="https://github.com/mikeihuang/GameAesthetics_S16/tree/master/Final/TheStruggleIsReal">Final: The Struggle Is Real</a>
 
 * Ralph Moreau <a href="https://github.com/ReidoKashi/Home_Game_Aesthetics/tree/master/Final/Final_New_Attempt/Prototype_1/1/a9/a9">Final</a>
+
+* Longze Xia <a href="https://github.com/LongzeXia/Final_Project_GA">Find Almonds</a>
